@@ -3,8 +3,28 @@
 ### Systems Engineering Student | Software Development
 
 Estudiante de **Ingeniería en Sistemas en la Universidad Tecnológica Nacional (UTN), Facultad Regional Mendoza**, Argentina. 
-https://www.linkedin.com/in/teresa-perello-sepulveda-9a84153b5/
 
+<a href="https://www.linkedin.com/in/teresa-perello-sepulveda-9a84153b5/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="linkedin-btn">
+   LinkedIn
+</a>
+.linkedin-btn {
+    display: inline-block;
+    background-color: #0A66C2;
+    color: white;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.linkedin-btn:hover {
+    background-color: #004182;
+}
 ## About Me
 
 - Estudiante de Ingeniería en Sistemas — UTN FRM.

@@ -5,26 +5,11 @@
 Estudiante de **Ingeniería en Sistemas en la Universidad Tecnológica Nacional (UTN), Facultad Regional Mendoza**, Argentina. 
 
 <a href="https://www.linkedin.com/in/teresa-perello-sepulveda-9a84153b5/"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="linkedin-btn">
-   LinkedIn
+   target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"
+       alt="LinkedIn">
 </a>
-.linkedin-btn {
-    display: inline-block;
-    background-color: #0A66C2;
-    color: white;
-    text-decoration: none;
-    padding: 4px 8px;
-    border-radius: 4px;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    font-weight: bold;
-}
 
-.linkedin-btn:hover {
-    background-color: #004182;
-}
 ## About Me
 
 - Estudiante de Ingeniería en Sistemas — UTN FRM.
@@ -72,8 +57,7 @@ Aplicación web de comercio electrónico desarrollada en equipo. Incluye catálo
 
 **Technologies:** React · JavaScript · Node.js · Express · MongoDB
 
-- https://muebleria-hermanos-jota-g11.vercel.app/
-- https://github.com/Ticran/muebleriaApp
+🌐 <a href="https://muebleria-hermanos-jota-g11.vercel.app/" target="_blank">Demo en vivo</a> · 📁 <a href="https://github.com/Ticran/muebleriaApp" target="_blank">muebleriaApp</a>
 
 ### University Events Management System
 

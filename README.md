@@ -3,12 +3,13 @@
 ### Systems Engineering Student | Software Development
 
 Estudiante de **Ingeniería en Sistemas en la Universidad Tecnológica Nacional (UTN), Facultad Regional Mendoza**, Argentina. 
+https://www.linkedin.com/in/teresa-perello-sepulveda-9a84153b5/
 
 ## About Me
 
 - Estudiante de Ingeniería en Sistemas — UTN FRM.
 - Egresada del colegio **Saint Paul, San Juan, Argentina**.
-- Cursando la certificación **Full Stack Developer en ITBA**.
+- Con certificación de **Full Stack Developer en ITBA**.
 - Inglés B2 — Certificado por Cambridge English.
 
 ## Tech Stack
@@ -49,11 +50,14 @@ Estudiante de **Ingeniería en Sistemas en la Universidad Tecnológica Nacional 
 
 Aplicación web de comercio electrónico desarrollada en equipo. Incluye catálogo dinámico, detalle de productos, carrito de compras y API REST con persistencia en MongoDB.
 
-**Technologies:** React · Vite · Node.js · Express · MongoDB
+**Technologies:** React · JavaScript · Node.js · Express · MongoDB
+
+- https://muebleria-hermanos-jota-g11.vercel.app/
+- https://github.com/Ticran/muebleriaApp
 
 ### University Events Management System
 
-Proyecto académico desarrollado en Java, aplicando programación orientada a objetos, herencia, composición, agregación y relaciones entre clases.
+Proyecto académico desarrollado en Java, aplicando programación orientada a objetos.
 
 **Technologies:** Java · Object-Oriented Programming
 
